@@ -17,3 +17,6 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+
+data/ANEEL/aneel.samp-2025.csv

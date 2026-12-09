@@ -2,74 +2,53 @@
 
 ### Investigação e inteligência de mercado
 
-![Capa do projeto — Mercado de Energia em Pernambuco](imagens/capa_projeto_pe_v4.png)
+![Capa do projeto — Mercado de Energia em Pernambuco](imagens/capa_pe.jpeg)
 
-**Referência metodológica:** Atlas do Mercado de Energia de Santa Catarina  
-**Status:** reconhecimento das fontes concluído; preparação e auditoria das bases em andamento.
+**Realização:** Renove Energia  
+**Panorama:** novembro de 2026
 
----
+## Sobre o estudo
 
-## Objetivo
+Este estudo apresenta um panorama do mercado de energia elétrica de Pernambuco, conectando geração, infraestrutura, consumo, território, economia e perspectivas para o futuro.
 
-Investigar como o mercado de energia elétrica se organiza em Pernambuco, considerando geração, infraestrutura, agentes, consumo e território.
-
-## Pergunta central
+A investigação parte de uma pergunta central:
 
 **Como está configurado o mercado de energia elétrica em Pernambuco: de onde vem a energia, como ela é gerada e distribuída, quem a consome e como a oferta e a demanda se organizam no território?**
 
-## Eixos de investigação
+## O que o panorama revela
 
-1. **Geração e fontes:** fontes, capacidade instalada, evolução e localização dos empreendimentos.
-2. **Infraestrutura e agentes:** geração, transmissão, distribuição, comercialização e concessões.
-3. **Consumo e mercado:** evolução do consumo, classes, consumidores cativos e livres e atividade industrial.
-4. **Território e economia:** distribuição espacial da geração e do consumo e relações com a atividade econômica, conforme a disponibilidade dos dados.
+- Pernambuco reúne **6.338,93 MW** de potência fiscalizada em operação na geração centralizada, com destaque para as fontes solar, hidrelétrica e eólica.
+- A geração distribuída já soma **179.570 empreendimentos** e **1.691,58 MW** de potência instalada, predominantemente solar.
+- A rede de distribuição da Neoenergia Pernambuco atende **4.295.310 unidades consumidoras ativas**, organizadas em **857 alimentadores** e **139 conjuntos**.
+- O consumo estadual alcançou **15.420,8 GWh em 2025**, com o mercado livre respondendo por **40,22%** desse total.
+- A geração distribuída está presente nos **185 municípios** pernambucanos, com Petrolina, Recife e Caruaru concentrando **27,2%** da potência instalada.
+- Petrolina lidera a geração distribuída, enquanto Recife concentra população, PIB municipal e unidades consumidoras — duas geografias que ajudam a compreender o mercado pernambucano.
 
-## Fontes prioritárias
+## Eixos do estudo
 
-| Fonte | Contribuição |
-|---|---|
-| EPE | Consumo e informações energéticas |
-| ANEEL | Regulação, agentes, geração e geração distribuída |
-| Neoenergia Pernambuco | Concessão, distribuição e informações operacionais |
-| IBGE | População, território e estrutura econômica |
-| Órgãos estaduais | Contexto econômico, territorial e energético |
+1. **Geração e fontes de energia** — geração centralizada e distribuída, fontes e composição da capacidade.
+2. **Infraestrutura e agentes** — concessão, rede de distribuição, unidades consumidoras e qualidade do serviço.
+3. **Consumo e mercado** — evolução do consumo, classes consumidoras e ambientes de contratação.
+4. **Território e economia** — geração distribuída, população, unidades consumidoras e atividade econômica nos municípios.
+5. **Perspectivas** — autoconsumo, baterias, rede, mercado livre e novas oportunidades para o solar em Pernambuco.
 
-As bases serão selecionadas conforme sua aderência às perguntas da investigação.
+## Fontes e método
 
-## Método
+O estudo foi construído a partir de dados públicos da **ANEEL**, da **EPE** e do **IBGE**, além de fontes oficiais e setoriais sobre regulação e perspectivas do mercado.
 
-**Reconhecer fontes → auditar bases → preparar dados → analisar → interpretar → comunicar.**
+O caminho da investigação foi:
 
-As conclusões deverão considerar a origem, a granularidade, o período, as unidades e as limitações de cada conjunto de dados.
+**Pergunta → fontes → auditoria das bases → indicadores → visualização → interpretação.**
 
-## Princípios de análise
+Os notebooks e arquivos de dados preservam as referências de 2026, permitindo reproduzir esta leitura e atualizá-la em novas edições do panorama.
 
-- Consumo não é geração.
-- Potência instalada não é energia efetivamente gerada.
-- Transmissão não é distribuição.
-- Mercado cativo, isoladamente, não representa o mercado total.
-- Geração centralizada não é geração distribuída.
-- Dados estaduais não sustentam conclusões municipais.
-- Correlação não demonstra causalidade.
+## Estrutura do repositório
 
-**Toda conclusão deve ser sustentada por dados, fonte identificada e método verificável.**
-
-## Situação atual
-
-- **EPE:** levantamento inicial realizado. A tabela `CONSUMO E NUMCONS SAM UF` permite analisar o consumo por UF, classe e tipo de consumidor; não possui identificação municipal.
-- **ANEEL:** conjuntos prioritários localizados e inspecionados.
-- **Neoenergia Pernambuco:** informações institucionais e operacionais consultadas.
-
-**Próxima atividade:** auditar `data/EPE/epe_consumo_mensal_original.csv` com Python e Pandas, verificando estrutura, registros, período, UFs, valores ausentes, duplicidades e possíveis efeitos dos filtros aplicados na exportação. Nenhuma análise será feita antes dessa validação.
-
-## Estrutura do projeto
-
-- `data/` — bases originais e derivadas.
-- `docs/` — documentação essencial.
+- `data/` — bases utilizadas, organizadas por fonte.
+- `notebooks/` — análises reproduzíveis.
+- `docs/` — documentação do estudo.
 - `imagens/` — recursos visuais.
-- `README.md` — orientação central do projeto.
-
-Explorações e registros intermediários podem permanecer na pasta operacional, fora do repositório principal.
+- `README.md` — apresentação do projeto.
 
 ---
 
